@@ -549,7 +549,10 @@
     "chart:incidents:f3ff3f85b58e042f006bd32ec4235c0a": "2026-12-26T10:13:23.567504+00:00",
     "chart:incidents:9400bc54beda042f006bd32ec4235c0a": "2026-12-26T16:27:24.160551+00:00",
     "chart:incidents:3d00bbfbbfdc042f006bd32ec4235c0a": "2026-12-26T16:27:24.160551+00:00",
-    "nws:https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.103c9b8c8ea6b8b564ef8b94288bfa0ee148c5ee.001.1": "2026-12-26T16:27:24.160551+00:00"
+    "nws:https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.103c9b8c8ea6b8b564ef8b94288bfa0ee148c5ee.001.1": "2026-12-26T16:27:24.160551+00:00",
+    "chart:incidents:d8009c74ca110430006bd32ec4235c0a": "2026-12-26T20:15:55.015464+00:00",
+    "nws:https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2c230fe6fa65c1584638867866b0455ce6b3399f.002.1": "2026-12-26T20:15:55.015464+00:00",
+    "nws:https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f647f61b3b33da0123ce78f98b883c84c562908a.001.1": "2026-12-26T20:15:55.015464+00:00"
   },
   "last_mode": "live"
 }
